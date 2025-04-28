@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Calculator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body
+class="font-mono min-h-screen flex items-center justify-center bg-gradient-to-r from-purple-500 to-indigo-500 text-white"
+>
+<div class="bg-gray-800 p-6 rounded-2xl shadow xl w-96">
+    <input type="text" 
+        type="text"
+        class="w-full bg-gray-900 mb-4 p-4 rounded-lg text-3xl text-right outline-none pointer-events-none"
+        value="0"
+        disabled
+    />
+    <div class="grid grid-cols-5 gap-4">
+        <!-- scientific functions row 1 -->
+         <button
+         class="bg-indigo-600 py-4 rounded-lg hover:bg-indigo-700 active:bg-indigo-800"
+         >
+            sin
+         </button>
+         <button
+         class="bg-indigo-600 py-4 rounded-lg hover:bg-indigo-700 active:bg-indigo-800"
+         >
+            cos
+         </button>
+         <button
+         class="bg-indigo-600 py-4 rounded-lg hover:bg-indigo-700 active:bg-indigo-800"
+         >
+            tan
+         </button>
+         <button
+         class="bg-indigo-600 py-4 rounded-lg hover:bg-indigo-700 active:bg-indigo-800"
+         >
+            log
+         </button>
+         <button
+         class="bg-indigo-600 py-4 rounded-lg hover:bg-indigo-700 active:bg-indigo-800"
+         >
+            ln
+         </button>
+
+         <!-- row 2 -->
+         <button
+         class="bg-indigo-600 py-4 rounded-lg hover:bg-indigo-700 active:bg-indigo-800"
+         >
+            &radic;
+         </button>
+         <button
+         class="bg-indigo-600 py-4 rounded-lg hover:bg-indigo-700 active:bg-indigo-800"
+         >
+            x&sup2;
+         </button>
+         <button
+         class="bg-indigo-600 py-4 rounded-lg hover:bg-indigo-700 active:bg-indigo-800"
+         >
+            &pi;
+         </button>
+         <button
+         class="bg-indigo-600 py-4 rounded-lg hover:bg-indigo-700 active:bg-indigo-800"
+         >
+            e
+         </button>
+         <button
+         class="bg-indigo-600 py-4 rounded-lg hover:bg-indigo-700 active:bg-indigo-800"
+         >
+            ^
+         </button>
+
+         <!-- standard calculator buttons -->
+          <button
+          class="bg-gray-600 py-4 rounded-lg hover:bg-gray-700 active:bg-gray-800"
+          >
+            C
+        </button>
+        <button
+          class=" bg-gray-600 py-4 rounded-lg hover:bg-gray-700 active:bg-gray-800"
+          >
+            &plusmn;
+        </button>
+        <button
+          class=" font-sans bg-gray-600 py-4 rounded-lg hover:bg-gray-700 active:bg-gray-800"
+          >
+            %
+        </button>
+        <button
+          class="bg-gray-600 py-4 rounded-lg hover:bg-gray-700 active:bg-gray-800"
+          >
+            /
+        </button>
+        <button
+          class="bg-gray-600 py-4 rounded-lg hover:bg-gray-700 active:bg-gray-800"
+          >
+            &#9003;
+        </button>
+
+        <!-- standard calc row 2 -->
+        <button
+        class="bg-gray-700 py-4 rounded-lg hover:bg-gray-800 active:bg-gray-900"
+        >
+          7
+      </button>
+      <button
+        class="bg-gray-700 py-4 rounded-lg hover:bg-gray-800 active:bg-gray-900"
+        >
+          8
+      </button>
+      <button
+        class="bg-gray-700 py-4 rounded-lg hover:bg-gray-800 active:bg-gray-900"
+        >
+          9
+      </button>
+      <button
+        class="bg-gray-600 py-4 rounded-lg hover:bg-blue-700 active:bg-blue-800"
+        >
+          *
+      </button>
+      <button
+        class="bg-gray-600 py-4 rounded-lg hover:bg-gray-800 active:bg-gray-900"
+        >
+          1/x
+      </button>
+      
+      <!-- standard calc row 3 -->
+      <button
+      class="bg-gray-700 py-4 rounded-lg hover:bg-gray-800 active:bg-gray-900"
+      >
+        4
+    </button>
+    <button
+      class="bg-gray-700 py-4 rounded-lg hover:bg-gray-800 active:bg-gray-900"
+      >
+        5
+    </button>
+    <button
+      class="bg-gray-700 py-4 rounded-lg hover:bg-gray-800 active:bg-gray-900"
+      >
+        6
+    </button>
+    <button
+      class="bg-gray-600 py-4 rounded-lg hover:bg-blue-700 active:bg-blue-800"
+      >
+        -
+    </button>
+    <button
+      class="bg-gray-600 py-4 rounded-lg hover:bg-gray-800 active:bg-gray-900"
+      >
+      |x|
+    </button>
+    <!-- standard calc row 4 -->
+    <button
+    class="bg-gray-700 py-4 rounded-lg hover:bg-gray-800 active:bg-gray-900"
+    >
+      1
+  </button>
+  <button
+    class="bg-gray-700 py-4 rounded-lg hover:bg-gray-800 active:bg-gray-900"
+    >
+      2
+  </button>
+  <button
+    class="bg-gray-700 py-4 rounded-lg hover:bg-gray-800 active:bg-gray-900"
+    >
+      3
+  </button>
+  <button
+    class="bg-gray-600 py-4 rounded-lg hover:bg-blue-700 active:bg-blue-800"
+    >
+     +
+  </button>
+  <button
+    class="bg-gray-600 py-4 rounded-lg hover:bg-gray-800 active:bg-gray-900"
+    >
+      exp
+  </button>
+
+  <!-- standard calc row 4 -->
+  <button
+  class=" col-span-2 bg-gray-700 py-4 rounded-lg hover:bg-gray-800 active:bg-gray-900"
+  >
+    0
+</button>
+<button
+  class="bg-gray-700 py-4 rounded-lg hover:bg-gray-700 active:bg-gray-800"
+  >
+    .
+</button>
+<button
+  class=" col-span-2 bg-green-600 py-4 rounded-lg hover:bg-green-700 active:bg-green-800"
+  >
+    =
+</button>
+ 
+    </div>
+</div>
+<script src="./app.js"></script>
+</body>
+</html>
